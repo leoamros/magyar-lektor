@@ -30,6 +30,14 @@ A [hibalista](skills/magyar-lektor/references/hibalista.md) kész szövegekben t
 
 Találtál olyat, ami hiányzik? [Küldd be](https://github.com/leoamros/magyar-lektor/issues/new?template=hiba.yml): mi volt rossz, mi a jó, és miért. Minden beküldést átnézek, magától semmi nem kerül a listába.
 
+## In English
+
+**Hungarian proofreading skill for AI agents.** AI-written Hungarian is often almost right: every word is spelled correctly, but the sentence is a word-for-word translation from English. This skill makes a fresh agent reread the text sentence by sentence and report wrong suffixes, articles and word order, calques and unfinished sentences, each with a fix and a reason. It leaves your style, code, numbers and quotations alone. The instructions and the shared list of mistakes are in Hungarian.
+
+```sh
+npx skills add leoamros/magyar-lektor
+```
+
 ## Licenc
 
 MIT
