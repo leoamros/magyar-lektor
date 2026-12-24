@@ -12,6 +12,7 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | Mindkét oldal bekapcsolja. | Mindkét oldal bekapcsolja az átmenetet. | hiányzó tárgy |
 | Ami nem támogatja, átugorja. | Amelyik böngésző nem támogatja, átugorja. | az „ami” nem utal semmire |
 | A forrásban megnézve a függvény egy sor. | A forrásban a függvény egyetlen sor. | alany nélküli igenév |
+| Minden állítás igaz volt, mégsem adott volna el. | Minden állítás igaz volt, mégsem adott volna el semmit. | elhagyott tárgy |
 
 ## Tükörfordítás
 
@@ -31,6 +32,9 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | a tulajdonságot át kell vezetni | a tulajdonságot be kell venni az átmenetbe | „transition” |
 | egy kép méret nélkül elmozdítja | a méret nélküli kép elmozdítja | a jelző a főnév elé kerül |
 | a navigációt az oldal tartalmával kell kiváltani | a navigációnak az oldal tartalmából kell indulnia | szó szerinti szerkezet |
+| melyik rendszer az igazság | melyik rendszer adata a mérvadó | „source of truth” |
+| a saját keresésére esik vissza | a saját keresését használja | „falls back to” |
+| nem törik el semmi | nem romlik el semmi | „nothing breaks” |
 
 ## Rag, vonzat, egyeztetés
 
@@ -45,6 +49,9 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | a modulok előtöltő linkjeire | a modulokat előtöltő linkekre | tárgyas igenév, nem birtok |
 | a Safari 26.2 előtti verziókat | a Safari 26.2 előtti verzióit | hiányzó birtokos rag |
 | a Chrome 70 és a Firefox 149 óta ismerik | a Chrome a 70-es, a Firefox a 149-es verzió óta ismeri | az „óta” elviszi az alanyt |
+| a tömbhöz hozzáfűzés | a tömbhöz való hozzáfűzés | főnévi szerkezetbe kell a „való” |
+| két metódust ír elő, `get()` és `has()` | két metódust ír elő, a `get()`-et és a `has()`-t | a kódnév is kap ragot |
+| a szolgáltató és a konzoljuk | a szolgáltató és a konzolja | egyes számú birtokos |
 
 ## Névelő
 
@@ -53,6 +60,7 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | a próbában Chromium kihagyta | a próbában a Chromium kihagyta | terméknév elé névelő kell |
 | a `import()`, a `[open]`, a `npm run dev` | az `import()`, az `[open]`, az `npm run dev` | a kiejtett hang dönt, kód előtt is |
 | ha a gombok szerverről jönnek | ha a gombok a szerverről jönnek | meghatározott szerver |
+| az `@plugin`, a `ssh-keygen` | a `@plugin`, az `ssh-keygen` | a kiejtés dönt, az írásjel nem számít |
 
 ## Igekötő, szórend, tagadás
 
@@ -71,6 +79,8 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | ha van azonosító és a kulcs szerepel | ha van azonosító, és a kulcs szerepel | két tagmondat között vessző |
 | WordPress rovat | WordPress-rovat | tulajdonnév és köznév összetétele |
 | MCP szerver, JSON oszlop | MCP-szerver, JSON-oszlop | betűszó és köznév összetétele |
+| Linuxos, Windows-os | linuxos, windowsos | az -s képzős alak kisbetűs, és egybeírjuk |
+| egy szerzős blog, két domaines oldal | egyszerzős blog, kétdomaines oldal | számnév + -s képzős szó egybe |
 
 ## Érthetőség
 
@@ -79,3 +89,6 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | az oldal inert lesz | az oldal inaktív (inert) lesz | a kevéssé ismert angol szót első alkalommal magyarázd |
 | de még ajánlja mellé | de a `report-to` mellé még ajánlja | a „mellé” nem utal semmire |
 | Az azonosító mellett rejtett listák is vannak. | Ha az azonosító első két betűjét kicseréled, egy rejtett lista azonosítóját kapod. | kimaradt a lépés, amelytől érthető; ha a szövegből nem derül ki, kérdezz rá |
+| egy zárójelpár ennyi garanciát megér | ennyi garancia megér egy zárójelpárt | felcserélt viszony: mi ér meg mit |
+| cache-eld a sorszámot (a sorok számát) | cache-eld a darabszámot | hasonló szó más jelentéssel |
+| A kettő közül ez a sürgősebb. (három dolog után) | A kulcscsere és az aláírás közül a kulcscsere a sürgősebb. | nem derül ki, melyik kettő |
