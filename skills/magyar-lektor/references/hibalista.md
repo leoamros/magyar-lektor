@@ -78,3 +78,4 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | --- | --- | --- |
 | az oldal inert lesz | az oldal inaktív (inert) lesz | a kevéssé ismert angol szót első alkalommal magyarázd |
 | de még ajánlja mellé | de a `report-to` mellé még ajánlja | a „mellé” nem utal semmire |
+| Az azonosító mellett rejtett listák is vannak. | Ha az azonosító első két betűjét kicseréled, egy rejtett lista azonosítóját kapod. | kimaradt a lépés, amelytől érthető; ha a szövegből nem derül ki, kérdezz rá |
