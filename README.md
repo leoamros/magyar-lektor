@@ -1,0 +1,35 @@
+# magyar-lektor
+
+Skill AI-ügynököknek (Claude Code és más, `SKILL.md`-t olvasó eszközök): magyar szövegek nyelvi lektorálása.
+
+Az AI által írt magyar szöveg sokszor nyelvtanilag majdnem jó, mégis megakad rajta az ember. „Ez mindig nem modális.” „Az első ötször érdekes.” „Egy fatális hibát kapsz.” Ez a skill ezeket keresi: a tükörfordítást, a rossz ragot és vonzatot, a hiányzó névelőt, a félbemaradt mondatot.
+
+## Telepítés
+
+```sh
+npx skills add leoamros/magyar-lektor
+```
+
+Vagy másold a `skills/magyar-lektor` mappát a `~/.claude/skills` alá.
+
+## Használat
+
+Kérd meg az ügynököt: „lektoráld ezt a cikket”, vagy Claude Code-ban `/magyar-lektor cikk.md`.
+
+A szöveget lehetőleg egy friss ügynök olvassa át, amelyik nem látta, hogyan készült, mert aki írta, az átsiklik a saját hibáin. Minden találathoz megkapod, hol van, mi volt, mi lett, miért, és hogy biztos vagy kérdéses.
+
+A stílusodat nem írja át, a tényeket nem ellenőrzi, a kódhoz, számokhoz és idézetekhez nem nyúl.
+
+## Mennyire jó?
+
+A [dev.leoamros.com](https://dev.leoamros.com) 31 cikkén próbáltam ki 2026 decemberében. Az első négyen még hibalista nélkül futott, és az előzőleg kézzel javított hibák nagy részét magától megtalálta. A másik 27 cikkben 201 találata volt, ebből 182 került be változtatás nélkül. Tévedni ezért tud: a javaslatait olvasd el, mielőtt elfogadod.
+
+## A hibalista
+
+A [hibalista](skills/magyar-lektor/references/hibalista.md) kész szövegekben tényleg előfordult hibákból áll. A skill hetente egyszer, használat közben megnézi, van-e belőle újabb, és letölti. Mást nem tölt le, és semmit nem küld el. A saját, helyi példáidat a `references/sajat.md` fájlba írja, azt a frissítés nem bántja. Ha a skillt újratelepíted, előtte mentsd el.
+
+Találtál olyat, ami hiányzik? [Küldd be](https://github.com/leoamros/magyar-lektor/issues/new?template=hiba.yml): mi volt rossz, mi a jó, és miért. Minden beküldést átnézek, magától semmi nem kerül a listába.
+
+## Licenc
+
+MIT

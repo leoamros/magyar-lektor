@@ -1,0 +1,29 @@
+name: Új hiba a listába
+description: Magyartalan vagy hibás fordulat, amelyet a lektornak fel kellene ismernie
+title: "Hiba: "
+labels: [hibalista]
+body:
+  - type: markdown
+    attributes:
+      value: Ez a bejelentés nyilvános. Ne legyen benne név, ügyfél, cím vagy belső szöveg, inkább írj hasonló, kitalált mondatot.
+  - type: input
+    id: rossz
+    attributes:
+      label: Rossz
+      placeholder: Ez mindig nem modális.
+    validations:
+      required: true
+  - type: input
+    id: jo
+    attributes:
+      label: Jó
+      placeholder: Ez soha nem modális.
+    validations:
+      required: true
+  - type: textarea
+    id: miert
+    attributes:
+      label: Miért hiba?
+      description: Egy mondat elég. Ha tudod, írd meg azt is, milyen angol fordulatból jött.
+    validations:
+      required: true
