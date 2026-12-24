@@ -46,6 +46,8 @@ A végén egy sor: hány mondatrészt javítanál, és a teljes szöveget elolva
 
 ## Javítás
 
+Ha csak átnézést kértek, a találatok után egy mondatban ajánld fel a javítást: „Beírjam a biztos javításokat?” Engedély nélkül ne írj a fájlba. Ha van köztük elütés vagy helyesírási hiba, azt külön is ajánld fel („Javítsam csak az elütéseket és a helyesírást?”): régi vagy erősen egyéni hangú szövegnél ez a jó választás, mert az elütés nem a szerző hangja, a mondatai viszont azok.
+
 Ha javítást kértek, a biztos találatokat írd be, a kérdéseseket sorold fel a felhasználónak. Utána olvasd újra a javított mondatokat a bekezdésükkel együtt: a javítás nem hozhat be új hibát, szóismétlést vagy más jelentést.
 
 ## Tanulás

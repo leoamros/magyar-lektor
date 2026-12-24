@@ -16,7 +16,7 @@ Vagy másold a `skills/magyar-lektor` mappát a `~/.claude/skills` alá.
 
 Kérd meg az ügynököt: „lektoráld ezt a cikket”, vagy Claude Code-ban `/magyar-lektor cikk.md`.
 
-A szöveget lehetőleg egy friss ügynök olvassa át, amelyik nem látta, hogyan készült, mert aki írta, az átsiklik a saját hibáin. Minden találathoz megkapod, hol van, mi volt, mi lett, miért, és hogy biztos vagy kérdéses.
+A szöveget lehetőleg egy friss ügynök olvassa át, amelyik nem látta, hogyan készült, mert aki írta, az átsiklik a saját hibáin. Minden találathoz megkapod, hol van, mi volt, mi lett, miért, és hogy biztos vagy kérdéses. A végén felajánlja a javítást: kijavíthat mindent, vagy csak az elütéseket és a helyesírást.
 
 Az üres, gépies fordulatokra („Ez nem egy eszköz, ez egy szemlélet.”) csak rákérdez, legfeljebb ötre szövegenként. A stílusodat nem írja át, a tényeket nem ellenőrzi, a kódhoz, számokhoz és idézetekhez nem nyúl.
 
