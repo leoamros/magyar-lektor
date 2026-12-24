@@ -18,7 +18,7 @@ Kérd meg az ügynököt: „lektoráld ezt a cikket”, vagy Claude Code-ban `/
 
 A szöveget lehetőleg egy friss ügynök olvassa át, amelyik nem látta, hogyan készült, mert aki írta, az átsiklik a saját hibáin. Minden találathoz megkapod, hol van, mi volt, mi lett, miért, és hogy biztos vagy kérdéses.
 
-A stílusodat nem írja át, a tényeket nem ellenőrzi, a kódhoz, számokhoz és idézetekhez nem nyúl.
+Az üres, gépies fordulatokra („Ez nem egy eszköz, ez egy szemlélet.”) csak rákérdez, legfeljebb ötre szövegenként. A stílusodat nem írja át, a tényeket nem ellenőrzi, a kódhoz, számokhoz és idézetekhez nem nyúl.
 
 ## Mennyire jó?
 
