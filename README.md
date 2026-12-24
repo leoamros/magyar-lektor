@@ -38,6 +38,19 @@ Találtál olyat, ami hiányzik? [Küldd be](https://github.com/leoamros/magyar-
 npx skills add leoamros/magyar-lektor
 ```
 
+## Változások
+
+A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
+
+### 2026. december 24.
+
+- **Felajánlja a javítást.** Az átnézés végén megkérdezi, beírja-e a biztos javításokat, vagy csak az elütéseket és a helyesírást. Régi, személyes hangú cikkeknél kellett: ott az elütés javítható, a szerző mondatai maradnak.
+- **„Mond valamit?” kérdés.** Rákérdez az üres, gépies mondatokra. Egy nyelvtanilag hibátlan szöveg is lehet üres, és ezt addig nem vette észre.
+- **13 új példa a hibalistában.** 51 megjelent cikk lektorálásakor kerültek elő.
+- **Angol leírás**, hogy az is megtalálja, aki angolul keres magyar lektort.
+- **3 új példa a hibalistában**, köztük a „hiba lakott benne”. Olvasás közben akadtam meg rajtuk, a lektor még átengedte őket.
+- **Első változat**, 40 példával. Azért készült, mert az AI magyar mondatai sokszor majdnem jók, és a helyesírás-ellenőrző ezeket nem jelzi.
+
 ## Licenc
 
 MIT
