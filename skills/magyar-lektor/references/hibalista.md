@@ -21,6 +21,8 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | aminek nem kell, hogy egyedi legyen | aminek nem kell egyedinek lennie | „doesn't need to be” |
 | Ez egy kis munka. | Ez kevés munka. | „a little work”; az „egy” az ellenkezőjét sugallja |
 | egy fatális hibát kapsz | fatális hibát kapsz | az angol „a/an” többnyire elmarad |
+| Két hiba lakott benne egyszerre. | Egyszerre két hiba is volt benne. | „bugs lived in it”; a hiba nem lakik sehol |
+| a beállítás egy fájlban él | a beállítás egy fájlban van | „lives in a file” |
 | elsüt egy eseményt | kivált egy eseményt | „fires an event” |
 | a promise elutasult | a böngésző elutasította a promise-t | ilyen ige nincs; mondd meg, ki tette |
 | az új oldal első képe kész | az új oldal első képkockája kész | „frame”, nem „picture” |
