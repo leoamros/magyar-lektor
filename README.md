@@ -44,6 +44,8 @@ A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 
 ### 2026. december 25.
 
+- **Külön kör az igéknek.** Minden igénél megnézi a tárgyát és a ragozását, a gombokon és a hibaüzenetekben is. Egy „másold be egy választ” két átnézésen is átcsúszott.
+- **Szöveg a kódban.** A sablonok változós mondatait valódi értékekkel összerakva olvassa el.
 - **4 új példa a hibalistában**: „másold be egy választ”, „ne vonj le semmit”, a kétértelmű „egyből”, és az „-e” szócskás ige helye a mondatban. Egy kész, lektorált oldalon maradtak bent.
 
 ### 2026. december 24.

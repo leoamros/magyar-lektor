@@ -22,7 +22,9 @@ Aki írta a szöveget, az a saját hibáin átsiklik. Ha te írtad vagy ebben a 
    - **Egyértelmű?** Mire utal az „ez”, „az”, „ott”; nem lehet-e félreérteni.
    - **Így mondanád egy kollégának?** Ha hangosan kimondva megállsz rajta, találd meg, miért.
    - **Mond valamit?** Ha kihúzod, és semmi nem vész el, jelezd. Tipikusan ilyen a „nem X, hanem Y” és az „ez nem X, ez Y”, ha az X-et senki nem állította; a hangzatos zárómondat, amely az előzőt ismétli; a nagyot mondó szó tény nélkül („átfogó”, „innovatív”); a felsorolás, amelynek két tagja ugyanazt jelenti. Ez mindig **kérdéses**, szövegenként legfeljebb az öt legfeltűnőbb, és magadtól soha nem írod át. Ami a szerző hangja (poén, túlzás, kiszólás), az nem ilyen.
-4. Minden gyanús helyet nézz meg még egyszer a szövegkörnyezetével. Csak azt tartsd meg, amiről meg tudod mondani, mi a hiba. Ízlésbeli eltérés nem hiba.
+4. Menj végig még egyszer, most csak az igéken. Mindegyiknél keresd meg a tárgyát: határozott tárgyhoz tárgyas ragozás kell („töltsd ki az űrlapot”), határozatlanhoz alanyi („tölts ki egy űrlapot”). Ha az igéhez tárgy vagy vonzat kell, legyen is ott. A rövid szövegeken a legkönnyebb átsiklani: gomb, címke, segédszöveg, hibaüzenet, állapotsor.
+5. Ha a szöveg programkódban vagy sablonban van, a kódban lévő mondatokat is olvasd el. A változós mondatot rakd össze minden ágon, két-három valódi értékkel, és úgy ítéld meg.
+6. Minden gyanús helyet nézz meg még egyszer a szövegkörnyezetével. Csak azt tartsd meg, amiről meg tudod mondani, mi a hiba. Ízlésbeli eltérés nem hiba.
 
 ## Amihez nem nyúlsz
 
