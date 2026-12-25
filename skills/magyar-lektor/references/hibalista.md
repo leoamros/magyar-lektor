@@ -71,6 +71,7 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | aztán ugrik az új oldal | aztán beugrik az új oldal | igekötő nélkül mást jelent |
 | minden frissítésre nem akarsz kérést | nem akarsz minden frissítésnél kérést | a tagadás helye megfordítja a jelentést |
 | Élesben kapcsold vissza. | Élesben kapcsold ki. | a „vissza” az ellenkezőjét is jelentheti |
+| megnézheted, a te neved szóba kerül-e | megnézheted, szóba kerül-e a te neved | az eldöntendő kérdésben az „-e” szócskás ige kerül előre |
 
 ## Helyesírás, írásjel
 
@@ -92,3 +93,4 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | egy zárójelpár ennyi garanciát megér | ennyi garancia megér egy zárójelpárt | felcserélt viszony: mi ér meg mit |
 | cache-eld a sorszámot (a sorok számát) | cache-eld a darabszámot | hasonló szó más jelentéssel |
 | A kettő közül ez a sürgősebb. (három dolog után) | A kulcscsere és az aláírás közül a kulcscsere a sürgősebb. | nem derül ki, melyik kettő |
+| Próbálj ki többet, egyből nem derül ki sok. | Próbálj ki többet, egyetlen próbából nem derül ki sok. | az „egyből” azt is jelenti, hogy azonnal; kétértelmű ragos számnév mellé kell a főnév |

@@ -42,6 +42,10 @@ npx skills add leoamros/magyar-lektor
 
 A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 
+### 2026. december 25.
+
+- **2 új példa a hibalistában**: a kétértelmű „egyből”, és az „-e” szócskás ige helye a mondatban. Egy kész, lektorált oldalon maradtak bent.
+
 ### 2026. december 24.
 
 - **Felajánlja a javítást.** Az átnézés végén megkérdezi, beírja-e a biztos javításokat, vagy csak az elütéseket és a helyesírást. Régi, személyes hangú cikkeknél kellett: ott az elütés javítható, a szerző mondatai maradnak.
