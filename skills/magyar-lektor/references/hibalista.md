@@ -38,6 +38,8 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | kiegészítő opcióként működik a legjobban | a jelszó mellé érdemes felkínálni | „works best as an additional option” |
 | keresztplatformosan | több platform között | „cross-platform” |
 | drasztikusan javítja a felhasználói élményt | sokat javít a felhasználói élményen | „drastically improves”; a „drasztikus” magyarul inkább kellemetlen változás |
+| egy hálózaton túli szolgáltatás | hálózaton át elérhető szolgáltatás | „over the network”; a „túli” épp az ellenkezőjét jelenti |
+| van egy térkép, hogy melyik cím hová visz | van egy lista arról, melyik cím hová visz | „map” |
 
 ## Rag, vonzat, egyeztetés
 
@@ -57,6 +59,12 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | a tömbhöz hozzáfűzés | a tömbhöz való hozzáfűzés | főnévi szerkezetbe kell a „való” |
 | két metódust ír elő, `get()` és `has()` | két metódust ír elő, a `get()`-et és a `has()`-t | a kódnév is kap ragot |
 | a szolgáltató és a konzoljuk | a szolgáltató és a konzolja | egyes számú birtokos |
+| Az űrlapot nem érinti a hiba. A keresőmező viszont igen. | Az űrlapot nem érinti a hiba. A keresőmezőt viszont igen. | az elhagyott ige tárgyat kér |
+| aminek tiltani kellene, a munkának haladni kell | aminek tiltania kellene, a munkának haladnia kell | „valaminek kell” mellett az igenév is kap személyragot |
+| A cikkeknek van egy rövid változata is. | A cikkeknek van egy rövid változatuk is. | többes számú birtokos |
+| ettől rosszabb | ennél rosszabb | összehasonlításban „-nál/-nél” |
+| kivéve az, hogy lassú | kivéve azt, hogy lassú | a „kivéve” tárgyat kér |
+| kilencven körüli fájlt olvas be | nagyjából kilencven fájlt olvas be | a „körüli” számot tesz jelzővé, darabszám mellé nem való |
 
 ## Névelő
 
@@ -77,6 +85,7 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | minden frissítésre nem akarsz kérést | nem akarsz minden frissítésnél kérést | a tagadás helye megfordítja a jelentést |
 | Élesben kapcsold vissza. | Élesben kapcsold ki. | a „vissza” az ellenkezőjét is jelentheti |
 | megnézheted, a te neved szóba kerül-e | megnézheted, szóba kerül-e a te neved | az eldöntendő kérdésben az „-e” szócskás ige kerül előre |
+| megnézem, hogy a kód rossz, vagy a gép | megnézem, hogy a kód rossz-e, vagy a gép | függő eldöntendő kérdésből hiányzik az „-e” |
 
 ## Helyesírás, írásjel
 
@@ -87,6 +96,9 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | MCP szerver, JSON oszlop | MCP-szerver, JSON-oszlop | betűszó és köznév összetétele |
 | Linuxos, Windows-os | linuxos, windowsos | az -s képzős alak kisbetűs, és egybeírjuk |
 | egy szerzős blog, két domaines oldal | egyszerzős blog, kétdomaines oldal | számnév + -s képzős szó egybe |
+| a 2026 decemberi kiadás | a 2026. decemberi kiadás | az „-i” képzős hónapnév előtt pont kell; a „2026 decemberében” pont nélkül jó |
+| AI-val, cachel, cachelve | AI-jal, cache-el, cache-elve | az AI kiejtve „éj-áj”; a néma betűre végződő szó után kötőjel kell |
+| Összehasonlításképp, a régi változat lassabb. | Összehasonlításképp a régi változat lassabb. | mondatkezdő határozó után magyarul nincs vessző |
 
 ## Nyelvtanilag jó, mégis sánta
 
@@ -175,3 +187,8 @@ Ezeken a legkönnyebb átsiklani, mert nincs bennük nyelvtani hiba. Főleg táb
 | Mindenkinek kell az SPF vagy a DKIM. Aki sok levelet küld, annak mindhárom kell. | Mindenkinek kell legalább az egyik az SPF és a DKIM közül. Aki sok levelet küld, annak mindkettő kell, és mellé a DMARC is. | „mindhárom”, de csak kettőről volt szó; minden „mindkettő”, „mindhárom”, „egyik sem” előtt számold meg, hány dolog szerepelt |
 | A kettő közül ez a sürgősebb. (három dolog után) | A kulcscsere és az aláírás közül a kulcscsere a sürgősebb. | nem derül ki, melyik kettő |
 | Próbálj ki többet, egyből nem derül ki sok. | Próbálj ki többet, egyetlen próbából nem derül ki sok. | az „egyből” azt is jelenti, hogy azonnal; kétértelmű ragos számnév mellé kell a főnév |
+| Ez a stílus ebből a CSS-ből lesz: (utána a kész CSS) | Ebből a stílusból ez a CSS lesz: | felcserélt irány: miből mi készül |
+| Tizennégy javítás van. Három távoli kódfuttatáshoz vezethet. | Tizennégy javítás van. Három hiba távoli kódfuttatáshoz vezethet. | a szám után elhagyott főnév rossz szóra utal: nem a javítás veszélyes |
+| Ha lejár vagy elfogy a kulcsa | Ha lejár a kulcsa, vagy elfogy a kerete | két ige közös alannyal, de csak az egyik illik hozzá |
+| a hibás cím, amin az ellenőrzés átment | a hibás cím, amit az ellenőrzés átengedett | a cím megy át, az ellenőrzés átengedi |
+| Ugyanebből az évből van egy másik cikkem. (utólag írt kiegészítésben) | 2013-ból van egy másik cikkem. | utólagos kiegészítésben nem derül ki, melyik évről van szó |
