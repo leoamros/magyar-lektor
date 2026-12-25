@@ -44,7 +44,7 @@ A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 
 ### 2026. december 25.
 
-- **2 új példa a hibalistában**: a kétértelmű „egyből”, és az „-e” szócskás ige helye a mondatban. Egy kész, lektorált oldalon maradtak bent.
+- **4 új példa a hibalistában**: „másold be egy választ”, „ne vonj le semmit”, a kétértelmű „egyből”, és az „-e” szócskás ige helye a mondatban. Egy kész, lektorált oldalon maradtak bent.
 
 ### 2026. december 24.
 

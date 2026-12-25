@@ -40,6 +40,8 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 
 | Rossz | Jó | Miért |
 | --- | --- | --- |
+| Másold be legalább egy választ. | Másolj be legalább egy választ. | határozatlan tárgy („egy választ”) mellé alanyi ragozás kell; felszólításnál könnyű átsiklani rajta |
+| egyetlen válaszból ne vonj le semmit | egyetlen válaszból ne vonj le következtetést | a „levon” mellől hiányzik, mit vonunk le |
 | az első ötször érdekes | az első öt alkalommal érdekes | az „első” mellé főnév kell |
 | fonttal beállított bolton | fontra állított boltban | valamire állítjuk, boltban |
 | a szkript a látogatóidnak fut | a szkript a látogatóidnál fut | valakinél fut |
