@@ -47,6 +47,14 @@ A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 - **Külön kör az igéknek.** Minden igénél megnézi a tárgyát és a ragozását, a gombokon és a hibaüzenetekben is. Egy „másold be egy választ” két átnézésen is átcsúszott.
 - **Szöveg a kódban.** A sablonok változós mondatait valódi értékekkel összerakva olvassa el.
 - **4 új példa a hibalistában**: „másold be egy választ”, „ne vonj le semmit”, a kétértelmű „egyből”, és az „-e” szócskás ige helye a mondatban. Egy kész, lektorált oldalon maradtak bent.
+- **Új csoport a hibalistában: „Nyelvtanilag jó, mégis sánta”**, 52 példával.
+- **Új csoport a hibalistában: „Papírízű, hivatali fordulat”**, 10 példával.
+- **Kötőszópróba.** Minden „de”, „pedig”, „tehát” és hasonló kötőszó mellett megnézi, tényleg van-e ellentét, ok vagy következmény a két állítás között.
+- **Az indokok ellenőrzése.** Ha a szöveg indokokat sorol fel, a lektor mindegyiknél megnézi, tényleg az állítás mellett szól-e, és nem mond-e ellent neki a szöveg egy másik része.
+- **Darabszám.** A „mindkettő”, „mindhárom” és hasonló szavak előtt megszámolja, hány dologról volt szó. Egy cikkben kettő után „mindhárom” állt.
+- **Ismétlődés az egész szövegben.** A végén megszámolja a visszatérő fordulatokat. Az egyik cikkben két egymás utáni bekezdés is ugyanazzal a „de ne…” intéssel zárult, és mondatonként olvasva ez senkinek nem tűnt fel.
+- **A lektort nem lektoráljuk.** A biztos javításai szó szerint kerülnek a szövegbe. Ha valamiért mégis más lesz belőle, azt a mondatot a lektor újra megnézi. A hibalistában szereplő „napi szerelés nélkül” is úgy született, hogy a lektor javaslatát utólag lerövidítettük.
+- **Külön kör a rövid szövegeknek.** A táblázatok celláit, az alcímeket és a listákat külön is végigolvassa, és mindegyik mellé leírja, hogyan mondaná ugyanezt valaki szóban. Ami ettől messze van, az sánta, akkor is, ha nyelvtanilag hibátlan. A folyó szövegen is elvégzi ezt a próbát, mondatonként. Három cikkben két teljes átnézés után is maradt 19 olyan mondat vagy felirat, amelyet senki nem mondana így.
 
 ### 2026. december 24.
 
