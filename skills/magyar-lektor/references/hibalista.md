@@ -40,6 +40,7 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | drasztikusan javítja a felhasználói élményt | sokat javít a felhasználói élményen | „drastically improves”; a „drasztikus” magyarul inkább kellemetlen változás |
 | egy hálózaton túli szolgáltatás | hálózaton át elérhető szolgáltatás | „over the network”; a „túli” épp az ellenkezőjét jelenti |
 | van egy térkép, hogy melyik cím hová visz | van egy lista arról, melyik cím hová visz | „map” |
+| kampószakasz, kampófázis, kampóállapot (egy játékban) | Hook State (kampó) | szótárból fordított szakszó, amelyet egy játékos sem használ |
 
 ## Rag, vonzat, egyeztetés
 
@@ -158,6 +159,9 @@ Ezeken a legkönnyebb átsiklani, mert nincs bennük nyelvtani hiba. Főleg táb
 | nagyobb betű kis képernyő felett | nagyobb betű az `sm` törésponttól felfelé | szó szerint a képernyő fölé kerül a betű |
 | Hol tértek el azóta | Miben tértek el azóta | tükörfordítás („where they diverged”) |
 | Sok egyidejű író van, akik nem tudnak sorban állni? | Sokan írnak bele egyszerre, és nem várhatnak egymásra? | tükörfordítás („many concurrent writers”), és az „író” elsőre foglalkozásnak hangzik |
+| Ha a próbát a fent említett részek egyikében sem sikerül teljesíteni | Ha elrontod a próbát | körülírás egyetlen ige helyett |
+| minden tevékenységnél -10% haladási büntetést kapsz | 10% haladást veszítesz | „progression penalty”; mondd ki, mi történik az olvasóval |
+| A második kampószakaszt elért túlélőket megölheti. | Ha egy túlélő már a második kampónál tart, megölheti. | hosszú igeneves jelző a főnév előtt; szóban tagmondat lesz belőle |
 
 ## Papírízű, hivatali fordulat
 

@@ -42,6 +42,12 @@ npx skills add leoamros/magyar-lektor
 
 A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 
+### 2026. december 26.
+
+- **Körülírás egyszerű ige helyett.** A lektor jelzi, ha egy szabály vagy leírás kerülő úton mond el valamit. Egy lektorált játékleírásban bent maradt, hogy „nem sikerül teljesíteni”, pedig csak annyi: „elrontod”.
+- **Hosszú jelző és szótárból fordított szakszó.** Mindkettő nyelvtanilag hibátlan volt, ezért csúszott át.
+- **4 új példa a hibalistában**, ugyanebből a szövegből.
+
 ### 2026. december 25.
 
 - **Külön kör az igéknek.** Minden igénél megnézi a tárgyát és a ragozását, a gombokon és a hibaüzenetekben is. Egy „másold be egy választ” két átnézésen is átcsúszott.
