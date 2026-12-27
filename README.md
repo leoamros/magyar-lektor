@@ -26,7 +26,7 @@ A [dev.leoamros.com](https://dev.leoamros.com) 31 cikkén próbáltam ki 2026 de
 
 ## A hibalista
 
-A [hibalista](skills/magyar-lektor/references/hibalista.md) kész szövegekben tényleg előfordult hibákból áll. A skill hetente egyszer, használat közben megnézi, van-e belőle újabb, és letölti. Mást nem tölt le, és semmit nem küld el. A saját, helyi példáidat a `references/sajat.md` fájlba írja, azt a frissítés nem bántja. Ha a skillt újratelepíted, előtte mentsd el.
+A [hibalista](skills/magyar-lektor/references/hibalista.md) kész szövegekben tényleg előfordult hibákból készült: rövid szabályok, mindegyik mellett egy-két példával. A skill hetente egyszer, használat közben megnézi, van-e belőle újabb, és letölti. Mást nem tölt le, és semmit nem küld el. A saját, helyi példáidat a `references/sajat.md` fájlba írja, azt a frissítés nem bántja. Ha a skillt újratelepíted, előtte mentsd el.
 
 Találtál olyat, ami hiányzik? [Küldd be](https://github.com/leoamros/magyar-lektor/issues/new?template=hiba.yml): mi volt rossz, mi a jó, és miért. Minden beküldést átnézek, magától semmi nem kerül a listába.
 
@@ -44,6 +44,8 @@ A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 
 ### 2026. december 27.
 
+- **A hibalista szabályokká alakítva.** 154 példából 52 szabály lett, a skill a listával együtt fele akkora. Egy próbaszövegen 32 találata volt, a régi, hosszú listával 31, és egy kivételével mindent megtalált, amit a régi.
+- **A listát végig el kell olvasnia.** A régi olyan hosszú volt, hogy az egyik lektor levágva látta, és a közepe kimaradt.
 - **A lektor a saját javaslatait is kimondja.** Egy félreérthető mondat helyett azt javasolta, hogy „négy hógolyóból egy jegeset dobhatsz”. A hibát megoldotta, de így senki nem beszél.
 - **A bevezető és az összefoglaló magában is megáll?** Egy hír összefoglalója a cikk nélkül ment ki Discordra, és nem derült ki belőle, mit jelent az angol szó az elején.
 - **6 új példa a hibalistában**, ugyanebből a hírből.
