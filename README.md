@@ -42,6 +42,12 @@ npx skills add leoamros/magyar-lektor
 
 A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 
+### 2026. december 27.
+
+- **A lektor a saját javaslatait is kimondja.** Egy félreérthető mondat helyett azt javasolta, hogy „négy hógolyóból egy jegeset dobhatsz”. A hibát megoldotta, de így senki nem beszél.
+- **A bevezető és az összefoglaló magában is megáll?** Egy hír összefoglalója a cikk nélkül ment ki Discordra, és nem derült ki belőle, mit jelent az angol szó az elején.
+- **6 új példa a hibalistában**, ugyanebből a hírből.
+
 ### 2026. december 26.
 
 - **Körülírás egyszerű ige helyett.** A lektor jelzi, ha egy szabály vagy leírás kerülő úton mond el valamit. Egy lektorált játékleírásban bent maradt, hogy „nem sikerül teljesíteni”, pedig csak annyi: „elrontod”.

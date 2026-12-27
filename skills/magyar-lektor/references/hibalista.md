@@ -41,6 +41,8 @@ Kész magyar szövegekben tényleg előfordult hibák, fajtánként egy-két pé
 | egy hálózaton túli szolgáltatás | hálózaton át elérhető szolgáltatás | „over the network”; a „túli” épp az ellenkezőjét jelenti |
 | van egy térkép, hogy melyik cím hová visz | van egy lista arról, melyik cím hová visz | „map” |
 | kampószakasz, kampófázis, kampóállapot (egy játékban) | Hook State (kampó) | szótárból fordított szakszó, amelyet egy játékos sem használ |
+| miért ne bízz minden hóemberben | miért kell vigyázni a hóemberekkel | „don't trust every…”; nem derül ki belőle, hogy veszélyes |
+| Tartsd rajtuk a szemed. | Tartsd szemmel őket. | „keep an eye on them” |
 
 ## Rag, vonzat, egyeztetés
 
@@ -162,6 +164,9 @@ Ezeken a legkönnyebb átsiklani, mert nincs bennük nyelvtani hiba. Főleg táb
 | Ha a próbát a fent említett részek egyikében sem sikerül teljesíteni | Ha elrontod a próbát | körülírás egyetlen ige helyett |
 | minden tevékenységnél -10% haladási büntetést kapsz | 10% haladást veszítesz | „progression penalty”; mondd ki, mi történik az olvasóval |
 | A második kampószakaszt elért túlélőket megölheti. | Ha egy túlélő már a második kampónál tart, megölheti. | hosszú igeneves jelző a főnév előtt; szóban tagmondat lesz belőle |
+| Négy hógolyóból egy jegeset dobhatsz. | Ha már van négy hógolyód, jeges hógolyót is dobhatsz. | így senki nem mondja; a jelző mellől hiányzik a főnév, és nem derül ki, hogy a négy hógolyó feltétel |
+| hogyan épül a hóbarikád | hogyan lehet hóbarikádot építeni | magától nem épül, valaki építi |
+| A gyilkos generátort fagyaszthat le vele, a túlélő ledöntött raklapot. | A gyilkos generátort fagyaszthat le vele, a túlélő viszont csak a már ledöntött raklapot. | táviratszerű; a „viszont csak” nélkül elvész a különbség |
 
 ## Papírízű, hivatali fordulat
 
@@ -183,6 +188,7 @@ Ezeken a legkönnyebb átsiklani, mert nincs bennük nyelvtani hiba. Főleg táb
 | Rossz | Jó | Miért |
 | --- | --- | --- |
 | az oldal inert lesz | az oldal inaktív (inert) lesz | a kevéssé ismert angol szót első alkalommal magyarázd |
+| Összeszedtük, mire jó a Snowskull. (a bevezetőben) | Elmondjuk, mire jó a hógolyó. | aki csak a bevezetőt látja, nem ismeri a cikkben megmagyarázott szót |
 | de még ajánlja mellé | de a `report-to` mellé még ajánlja | a „mellé” nem utal semmire |
 | Az azonosító mellett rejtett listák is vannak. | Ha az azonosító első két betűjét kicseréled, egy rejtett lista azonosítóját kapod. | kimaradt a lépés, amelytől érthető; ha a szövegből nem derül ki, kérdezz rá |
 | Belső rendszerben bevezetném: kevés a felhasználó, tudod, ki milyen gépet használ. | Belső rendszerben bevezetném: kevés a felhasználó, ezért könnyű mindenkinek megmutatni, hogyan működik a passkey. | az indok nem kapcsolódik az állításhoz; minden felsorolt indoknál kérdezd meg: ez miért szól mellette? |
