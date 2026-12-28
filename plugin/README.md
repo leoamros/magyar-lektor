@@ -16,6 +16,8 @@ No code, no network. The skill is two Markdown files: the instructions and the l
 
 If you spot a mistake it missed, Claude can give you a link to report it yourself on GitHub. The standalone skill in the GitHub repository can update its list of mistakes. This plugin can't: its list changes only when a new version of the plugin is released.
 
+[Privacy](PRIVACY.md)
+
 ## Licenc
 
 MIT. Forráskód, változások, hibajelentés: https://github.com/leoamros/magyar-lektor
