@@ -42,6 +42,10 @@ npx skills add leoamros/magyar-lektor
 
 A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 
+### 2026. december 28.
+
+- **Hármas a ritmus kedvéért.** A lektor rákérdez, ha egy felsorolás harmadik tagja csak a lendület miatt került oda. Egy cikkben ez állt: „Konstanst is tehetsz bele, interfészt is megvalósíthat, és statikus metódusa is lehet”, pedig a harmadikról a cikk sehol nem beszélt. A valódi hármast nem bántja.
+
 ### 2026. december 27.
 
 - **A hibalista szabályokká alakítva.** 154 példából 52 szabály lett, a skill a listával együtt fele akkora. Egy próbaszövegen 32 találata volt, a régi, hosszú listával 31, és egy kivételével mindent megtalált, amit a régi.
