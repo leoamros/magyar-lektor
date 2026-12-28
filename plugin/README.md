@@ -6,7 +6,11 @@ The skill's instructions and its list of mistakes are in Hungarian.
 
 ## Használat
 
-Kérd meg Claude-ot: „lektoráld ezt a cikket” vagy „nézd át ennek a levélnek a magyarságát”.
+Kérd meg Claude-ot, például így:
+
+- „Lektoráld ezt a cikket.” (Proofread this article.)
+- „Nézd át ennek a levélnek a magyarságát.” (Check the Hungarian in this letter.)
+- „Ellenőrizd a nyelvtant ebben a szövegben.” (Check the grammar in this text.)
 
 Minden találatnál megkapod, hol van, mi a hibás rész, mi lenne helyette jó, miért, és hogy biztos vagy kérdéses. A végén felajánlja a javítást. A stílusodat nem írja át, a tényeket nem ellenőrzi. Tévedhet, ezért olvasd el a javaslatait, mielőtt elfogadod őket.
 

@@ -1,7 +1,7 @@
 {
     "name": "magyar-lektor",
     "displayName": "Magyar lektor",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Hungarian proofreading: finds wrong suffixes, articles and word order, word-for-word translations and unfinished sentences. Magyar szövegek nyelvi lektorálása.",
     "author": {
         "name": "Leoamros",
