@@ -1,0 +1,14 @@
+{
+    "name": "magyar-lektor",
+    "displayName": "Magyar lektor",
+    "version": "1.0.0",
+    "description": "Hungarian proofreading: finds wrong suffixes, articles and word order, word-for-word translations and unfinished sentences. Magyar szövegek nyelvi lektorálása.",
+    "author": {
+        "name": "Leoamros",
+        "url": "https://leoamros.com"
+    },
+    "homepage": "https://dev.leoamros.com/ai-magyar-nyelvtan-lektor-skill",
+    "repository": "https://github.com/leoamros/magyar-lektor",
+    "license": "MIT",
+    "keywords": ["hungarian", "magyar", "proofreading", "grammar", "lektor"]
+}

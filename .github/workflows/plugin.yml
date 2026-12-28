@@ -1,0 +1,25 @@
+name: Bővítmény
+
+on:
+  push:
+    branches: [main]
+    paths: ['skills/**', 'plugin/**', 'LICENSE', '.github/plugin.sh', '.github/workflows/plugin.yml']
+
+permissions:
+  contents: write
+
+concurrency: plugin
+
+jobs:
+  plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh .github/plugin.sh
+      - run: |
+          git add plugin
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(plugin): a bővítmény frissítése a skillből'
+          git push
