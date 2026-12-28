@@ -12,6 +12,8 @@ npx skills add leoamros/magyar-lektor
 
 Vagy másold a `skills/magyar-lektor` mappát a `~/.claude/skills` alá.
 
+A lektor a [Claude bővítménytárában](https://claude.ai/customize/plugins/id/1054c56b-25e0-4204-aeec-4f0db916e3cb%40anthropic-plugin-directory?via=directory) is fent van. Onnan parancs nélkül telepítheted, csak be kell lépned a Claude-fiókodba. A szabályai ugyanazok, de a hibalistája nem magától frissül, hanem a bővítmény új verziójával, és a saját példáidat nem jegyzi fel.
+
 ## Használat
 
 Kérd meg az ügynököt: „lektoráld ezt a cikket”, vagy Claude Code-ban `/magyar-lektor cikk.md`.
@@ -32,7 +34,7 @@ Találtál olyat, ami hiányzik? [Küldd be](https://github.com/leoamros/magyar-
 
 ## In English
 
-**Hungarian proofreading skill for AI agents.** AI-written Hungarian is often almost right: every word is spelled correctly, but the sentence is a word-for-word translation from English. This skill makes a fresh agent reread the text sentence by sentence and report wrong suffixes, articles and word order, calques and unfinished sentences, each with a fix and a reason. It leaves your style, code, numbers and quotations alone. The instructions and the shared list of mistakes are in Hungarian.
+**Hungarian proofreading skill for AI agents.** AI-written Hungarian is often almost right: every word is spelled correctly, but the sentence is a word-for-word translation from English. This skill makes a fresh agent reread the text sentence by sentence and report wrong suffixes, articles and word order, calques and unfinished sentences, each with a fix and a reason. It leaves your style, code, numbers and quotations alone. The instructions and the shared list of mistakes are in Hungarian. The skill is also available [as a plugin](https://claude.ai/customize/plugins/id/1054c56b-25e0-4204-aeec-4f0db916e3cb%40anthropic-plugin-directory?via=directory) in Claude's plugin directory (Claude account required).
 
 ```sh
 npx skills add leoamros/magyar-lektor
@@ -40,10 +42,11 @@ npx skills add leoamros/magyar-lektor
 
 ## Változások
 
-A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
+A skill hibalistája magától frissül, az új szabályokhoz telepítsd újra. A bővítménynél mindkettő az új verzióval érkezik.
 
 ### 2026. december 28.
 
+- **Bővítményként is telepíthető** a Claude bővítménytárából. A bővítmény a skillből készül, ezért minden új szabály abba is bekerül.
 - **Hármas a ritmus kedvéért.** A lektor rákérdez, ha egy felsorolás harmadik tagja csak a lendület miatt került oda. Egy cikkben ez állt: „Konstanst is tehetsz bele, interfészt is megvalósíthat, és statikus metódusa is lehet”, pedig a harmadikról a cikk sehol nem beszélt. A valódi hármast nem bántja.
 - **Dupla rag.** Ami már ragozott, nem kap még egyet. Egy cikkben „a »mindent vagy semmit«-et adja” maradt benne, a szerző vette észre.
 
