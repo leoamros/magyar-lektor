@@ -21,7 +21,7 @@ Aki írta a szöveget, az a saját hibáin átsiklik. Ha te írtad vagy ebben a 
 6. **Bekezdésenként** a kötőszavak, a visszautalások, a darabszámok és az indokok.
 7. **Magában is megáll?** A bevezetőt, a leírást és a közösségi oldalra vagy csevegőbe szánt összefoglalót olvasd el úgy, mintha csak ez lenne előtted.
 8. **Az egész szövegen** nézd meg, mi ismétlődik. Számold is meg.
-9. **Mond valamit?** Ha egy mondatot kihúzol, és semmi nem vész el, jelezd: ilyen a „nem X, hanem Y”, ha az X-et senki nem állította, az előzőt ismétlő zárómondat, a nagyot mondó szó tény nélkül („átfogó”, „innovatív”). Ez mindig **kérdéses**, szövegenként legfeljebb öt, és magadtól nem írod át. A szerző poénja, túlzása, kiszólása nem ilyen.
+9. **Mond valamit?** Ha egy mondatot kihúzol, és semmi nem vész el, jelezd: ilyen a „nem X, hanem Y”, ha az X-et senki nem állította, az előzőt ismétlő zárómondat, a hármas felsorolás fölösleges tagja, a nagyot mondó szó tény nélkül („átfogó”, „innovatív”). Ez mindig **kérdéses**, szövegenként legfeljebb öt, és magadtól nem írod át. A szerző poénja, túlzása, kiszólása nem ilyen.
 10. Minden gyanús helyet nézz meg még egyszer a szövegkörnyezetével. Csak azt tartsd meg, amiről meg tudod mondani, mi a hiba. Az ízlésbeli eltérés nem hiba, de az igen, ha egy mondatot magyarul senki nem mondana így.
 11. **A saját javaslataidat is mondd ki**, a szomszédos mondatokkal együtt. Ha a javítás megoldja a hibát, de így szóban senki nem mondaná, írd át az egész mondatot, vagy bontsd ketté.
 

@@ -58,6 +58,7 @@ Nyelvtanilag jó, ezért a legkönnyebb átsiklani rajta. Főleg címben, tábl�
 - **Hivatali fordulat.** „elutasításra kerül” → „elutasítják” · „védelmet biztosít” → „véd” · „aláírással rendelkezik” → „aláírták” · „a postaládába történő kézbesítés” → „hogy a levél megérkezik” · „is frissítendő” → „frissítsd is” · „visszavonható” → „vissza tudod vonni”. A „megfelelő” nem mondja meg, mi a jó.
 - **Hosszú igeneves jelző.** „A második kört elért játékosok kieshetnek.” → „Ha egy játékos már a második körben jár, kieshet.”
 - **Üres felvezetés vagy csattanó.** „Fontos megérteni, hogy a hitelesítés nem garantálja…” → „A hitelesítés nem garantálja…” · „A kiadó kapcsolja be. Vagy nem kapcsolja be.” → „A kiadónak kell engedélyeznie, és nem mindegyik teszi meg.”
+- **Hármas a ritmus kedvéért.** „Konstanst is tehetsz bele, interfészt is megvalósíthat, és statikus metódusa is lehet.” → „Konstanst is tehetsz bele, és interfészt is megvalósíthat.” Három egyforma felépítésű tagmondatnál, jelzőnél vagy példánál kérdezd meg, mindegyik kell-e az olvasónak. Ha a harmadik csak odakerült, jelezd kérdésesként. A valódi hármas (három lépés, három termék) marad.
 - **Táviratstílus, amelyben elvész a különbség.** „A gyilkos generátort fagyaszthat le, a túlélő ledöntött raklapot.” → „A gyilkos generátort fagyaszthat le, a túlélő viszont csak a már ledöntött raklapot.”
 
 ## Összeáll-e a gondolat?
