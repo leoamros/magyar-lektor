@@ -41,7 +41,7 @@ Fordítsd vissza angolra. Ha szóról szóra egy szokásos angol mondat jön ki,
 - **A kódnév is kap ragot.** „két metódust ír elő, `get()` és `has()`” → „két metódust ír elő, a `get()`-et és a `has()`-t”
 - **Ami már ragozott, nem kap még egy ragot.** Idézőjeles kifejezésnél könnyű elnézni: „a »mindent vagy semmit«-et adja” → „a »mindent vagy semmit« adja”
 - **Szám és idő.** „az első ötször” → „az első öt alkalommal” · „kilencven körüli fájlt” → „nagyjából kilencven fájlt” · „a Chrome 70 óta ismeri” → „a Chrome a 70-es verzió óta ismeri”
-- **Névelő.** Terméknév és meghatározott dolog elé kell: „Chromium kihagyta” → „a Chromium kihagyta”. Az a/az a kiejtésen múlik, kód előtt is: „az `import()`”, „az `npm run dev`”, „a `@plugin`”.
+- **Névelő.** Terméknév és meghatározott dolog elé kell: „Chromium kihagyta” → „a Chromium kihagyta”. Az a/az a kiejtésen múlik, kód előtt is: „az `import()`”, „az `mb_substr()`”, „a `@plugin`”.
 - **Szórend.** A hangsúlyos rész közvetlenül az ige elé kerül, az igekötő az ige mögé: „megnyitja az ablakot modálisan” → „modálisan nyitja meg az ablakot”. A tagadás helye a jelentést is megfordíthatja: „minden frissítésre nem akarsz kérést” → „nem akarsz minden frissítésnél kérést”.
 - **Igekötő.** Ha hiányzik vagy félrevisz, mást jelent: „aztán ugrik az új oldal” → „aztán beugrik az új oldal” · „tovább adhatja” → „továbbadhatja”. „Vissza” csak oda megy valami, ahonnan jött.
 - **Az „-e” a kérdezett igéhez tapad.** „megnézheted, a neved szóba kerül-e” → „megnézheted, szóba kerül-e a neved” · „megnézem, hogy a kód rossz” → „megnézem, hogy a kód rossz-e”

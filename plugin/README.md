@@ -18,9 +18,19 @@ Minden találatnál megkapod, hol van, mi a hibás rész, mi lenne helyette jó,
 
 No code, no network. The skill is two Markdown files: the instructions and the list of mistakes. It has no scripts, hooks or servers, it downloads nothing, and it doesn't send your text anywhere outside Claude. If Claude wrote the text itself, or if there are several long texts, it may start subagents inside Claude to read them with fresh eyes.
 
-If you spot a mistake it missed, Claude can give you a link to report it yourself on GitHub. The standalone skill in the GitHub repository can update its list of mistakes. This plugin can't: its list changes only when a new version of the plugin is released.
+The standalone skill in the GitHub repository can update its list of mistakes. This plugin can't: its list changes only when a new version of the plugin is released.
 
-[Privacy](PRIVACY.md)
+## Privacy
+
+The plugin has no server, account, analytics or tracking.
+
+- **What it reads:** only the text you ask Claude to proofread. That text may contain personal data, such as names in a letter.
+- **What it stores:** nothing. It writes to your file only if you ask Claude to make the corrections.
+- **What the author receives:** nothing. Claude processes your text under your own agreement with Anthropic, whose [privacy policy](https://www.anthropic.com/legal/privacy) applies.
+
+## Report a mistake
+
+If you spot a mistake it missed, or have a question, open an issue on [GitHub](https://github.com/leoamros/magyar-lektor/issues). Issues are public, so leave out names and other personal data.
 
 ## Licenc
 

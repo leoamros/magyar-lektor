@@ -56,7 +56,3 @@ Ha javítást kértek, a biztos találatokat írd be, a kérdéseseket sorold fe
 ## Tanulás
 
 Ha a felhasználó olyan hibát javít, amelyet nem vettél észre: javítsd a szövegben, és keresd meg ugyanezt a többi szövegben is.
-
-## A közös hibalista
-
-**Beküldés.** Magadtól soha ne küldj el semmit. Ha egy új hibafajta másnak is hasznos lehet, ajánld fel a felhasználónak egyszer. Írj hozzá kitalált példamondatot, amelyben nincs név, ügyfél, cím vagy belső szöveg, mutasd meg szó szerint, és add meg a linket, ahol a felhasználó maga beküldheti: https://github.com/leoamros/magyar-lektor/issues/new?template=hiba.yml

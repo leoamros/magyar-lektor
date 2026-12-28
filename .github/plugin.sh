@@ -17,6 +17,12 @@ if grep -nE 'csak skill|frissit|Frissítés|sajat\.md|curl|scripts/' "$to/SKILL.
     exit 1
 fi
 
+# A bővítménytár szavakra keres: parancs vagy webcím a skill szövegében, példának is, megállítja a verziót.
+if grep -rnE 'https?://|\b(npm|npx|pnpm|yarn|pip|curl|wget|bash|sudo|git (clone|push|pull|commit))\b' "$to"; then
+    echo "Parancs vagy webcím van a bővítmény szövegében: írj helyette más példát." >&2
+    exit 1
+fi
+
 # Ha változott valami a legutóbbi commit óta, a verzió eggyel nő (egyszer, akárhányszor fut le).
 json=plugin/.claude-plugin/plugin.json
 old=$(git show "HEAD:$json" 2>/dev/null | sed -n 's/.*"version": "\(.*\)".*/\1/p')
