@@ -39,6 +39,7 @@ Fordítsd vissza angolra. Ha szóról szóra egy szokásos angol mondat jön ki,
 - **„Valaminek kell” mellett az igenév ragot kap.** „a munkának haladni kell” → „a munkának haladnia kell”
 - **Az elhagyott ige is kéri a ragot.** „Az űrlapot nem érinti. A keresőmező viszont igen.” → „A keresőmezőt viszont igen.”
 - **A kódnév is kap ragot.** „két metódust ír elő, `get()` és `has()`” → „két metódust ír elő, a `get()`-et és a `has()`-t”
+- **Ami már ragozott, nem kap még egy ragot.** Idézőjeles kifejezésnél könnyű elnézni: „a »mindent vagy semmit«-et adja” → „a »mindent vagy semmit« adja”
 - **Szám és idő.** „az első ötször” → „az első öt alkalommal” · „kilencven körüli fájlt” → „nagyjából kilencven fájlt” · „a Chrome 70 óta ismeri” → „a Chrome a 70-es verzió óta ismeri”
 - **Névelő.** Terméknév és meghatározott dolog elé kell: „Chromium kihagyta” → „a Chromium kihagyta”. Az a/az a kiejtésen múlik, kód előtt is: „az `import()`”, „az `npm run dev`”, „a `@plugin`”.
 - **Szórend.** A hangsúlyos rész közvetlenül az ige elé kerül, az igekötő az ige mögé: „megnyitja az ablakot modálisan” → „modálisan nyitja meg az ablakot”. A tagadás helye a jelentést is megfordíthatja: „minden frissítésre nem akarsz kérést” → „nem akarsz minden frissítésnél kérést”.

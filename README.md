@@ -45,6 +45,7 @@ A hibalista magától frissül, a skill új szabályaihoz telepítsd újra.
 ### 2026. december 28.
 
 - **Hármas a ritmus kedvéért.** A lektor rákérdez, ha egy felsorolás harmadik tagja csak a lendület miatt került oda. Egy cikkben ez állt: „Konstanst is tehetsz bele, interfészt is megvalósíthat, és statikus metódusa is lehet”, pedig a harmadikról a cikk sehol nem beszélt. A valódi hármast nem bántja.
+- **Dupla rag.** Ami már ragozott, nem kap még egyet. Egy cikkben „a »mindent vagy semmit«-et adja” maradt benne, a szerző vette észre.
 
 ### 2026. december 27.
 
