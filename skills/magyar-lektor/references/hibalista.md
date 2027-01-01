@@ -53,6 +53,7 @@ Nyelvtanilag jó, ezért a legkönnyebb átsiklani rajta. Főleg címben, tábl�
 
 - **Kulcsszavak ige nélkül.** „több fájl, színkiemelés, keresés mappában” → „több fájlt is megnyithatsz, színezi a kódot, és mappában is tud keresni”
 - **Túl rövid: nem derül ki, mi, mit, minek.** „Ha nincs megfelelője” → „Mit tegyél, ha egy programnak nincs linuxos megfelelője?” · „szeretsz állítgatni” → „szereted állítgatni a rendszert” · „mindenből a legújabb” → „mindenből a legújabb változat van rajta”
+- **Kettőspont és link az ige helyett.** „Mit kell tenni, és mit, ha baj van: külön cikkben írtam le.” → „A teendőket külön cikkben írtam le. Abban az is benne van, mit csinálj, ha baj van.”
 - **Magában álló jelző.** „Négy hógolyóból egy jegeset dobhatsz.” → „Ha már van négy hógolyód, jeges hógolyót is dobhatsz.”
 - **Az olvasó szándékáról beszél a dolog előnye helyett.** „ha segítséget akarsz találni” → „ehhez találsz a legkönnyebben segítséget”. Az „akarsz” gyakran csak kitölti a mondatot.
 - **Körülírás egyszerű ige helyett.** Mondd ki, mi történik, és kivel. „nem sikerül teljesíteni” → „elrontod” · „haladási büntetést kapsz” → „haladást veszítesz”. Feltétel, szám és kivétel nem veszhet el.

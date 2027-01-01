@@ -44,6 +44,10 @@ npx skills add leoamros/magyar-lektor
 
 A skill hibalistája magától frissül, az új szabályokhoz telepítsd újra. A bővítménynél mindkettő az új verzióval érkezik.
 
+### 2027. január 1.
+
+- **Kettőspont és link az ige helyett.** Egy összesítő cikkben ez állt: „Mit kell tenni, és mit, ha gyanús, hogy már jártak nálad: külön cikkben írtam le.” A lektor átengedte, a szerző vette észre.
+
 ### 2026. december 28.
 
 - **Bővítményként is telepíthető** a Claude bővítménytárából. A bővítmény a skillből készül, ezért minden új szabály abba is bekerül.
